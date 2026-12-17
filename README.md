@@ -83,7 +83,7 @@ On a single machine, `export OMPI_MCA_btl=^tcp` silences Open MPI's TCP warnings
 ## Benchmarks
 
 ```bash
-bash benchmarks.sh 5                   # every configuration 5 times -> results.csv
+bash run_benchmarks.sh 5                   # every configuration 5 times -> results.csv
 python3 analyze.py results.csv 4        # summary.csv and the three plots
 ```
 
