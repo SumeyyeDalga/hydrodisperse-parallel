@@ -1,0 +1,12 @@
+# compiled programs
+sequential
+mpi_dispersion
+pthread_dispersion
+*.o
+
+# python
+__pycache__/
+
+# editor / OS
+.vscode/
+.DS_Store
